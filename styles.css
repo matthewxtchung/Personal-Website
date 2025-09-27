@@ -75,3 +75,31 @@ body, html {
 .links a:hover {
     color: #FFFFFF;
 }
+
+@media (max-width: 575px) {
+  .title {
+    font-size: 45px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .links {
+    font-size: 16px;
+  }
+}
+
+@media (max-height: 470px) {
+  .title {
+    font-size: 45px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .links {
+    font-size: 16px;
+  }
+}
