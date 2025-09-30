@@ -17,12 +17,50 @@
             </div>
             <div>
                 <nav class="navbar">
-                    <a href="#">about me</a>
+                    <a href="#about">about me</a>
                     <a href="#">projects</a>
                     <a href="#">contact</a>
                 </nav>
             </div>
         </div>
     </div>
+
+    <div class="subpage" id="about">
+        <div class="container">
+            <h2 class="subheading">about me</h2>
+            <div class="paragraph">
+                <p>
+                    Curiosity has always been my starting point, and technology gave me the perfect space to explore it — there's always something new to break, fix, or learn. That's why I chose to study Computer Science.
+                </p>
+
+                <p>
+                    Growing up, my dad had this one line that he'd repeat over and over again:
+                </p>
+
+                <p>
+                    "Always be curious".
+                </p>
+
+                <p>
+                    To me, it's more than advice, but a challenge to never stop asking why, to dig deeper, and to do everything with a mind that's open. Right now, active learning is my top priority, and I approach every challenge as an opportunity to expand my understanding and strengthen my skills. Whether its experimenting new technologies or refining fundamentals, I strive to make a conscious effort to stay engaged, ask questions, and "be curious". Curiosity got me here, and it's what will keep pushing me forward.
+                </p>
+
+                <p>
+                    Outside of my studies, you'll probably find me either on a football pitch, at the gym, deep in a video game, or experimenting with new coding projects. You definitely won't find me at the beach. I hate the beach.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+      window.addEventListener('scroll', function() {
+        const navbar = document.querySelector('.navbar');
+        if (window.scrollY > 0) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+      });
+    </script>
 </body>
 </html>

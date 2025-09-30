@@ -3,11 +3,12 @@
 body, html {
   background-color: #000000;
   color: #FFFFFF;
+  scroll-behavior: smooth;
 }
 
 .container {
-    padding-left: 10vw;
-    padding-right: 10vw;
+    padding-left: 8vw;
+    padding-right: 8vw;
     margin: 0 auto;
 }
 
@@ -34,7 +35,7 @@ body, html {
 .navbar {
   position: fixed;
   top: 4.3rem;
-  right: 12vw;
+  right: 10vw;
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
@@ -42,6 +43,12 @@ body, html {
   font-weight: 400;
   font-size: 22px;
   align-items: flex-end;
+  transition: top 0.6s ease, transform 0.6s ease;
+}
+
+.navbar.scrolled {
+  top: 45%;
+  transform: translateY(-50%);
 }
 
 .navbar a {
@@ -57,7 +64,7 @@ body, html {
 
 .links {
     margin-top: 20px;
-    position: fixed;
+    position: absolute;
     display: flex;
     gap: 3.5rem;
     z-index: 10;
@@ -65,6 +72,7 @@ body, html {
     font-weight: 600;
     font-size: 20px;  
 }
+
 .links a {
     color: #ABABAB;
     text-decoration: none;
@@ -73,6 +81,35 @@ body, html {
 }
 
 .links a:hover {
+    color: #FFFFFF;
+}
+
+#about {
+  scroll-margin-top: -265px;
+}
+
+.subpage {
+  height: 150vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 8vw;
+  padding-right: 8vw;
+}
+
+.subheading {
+    font-size: 60px;
+    font-weight: 600;
+    font-family: 'Schibsted Grotesk', sans-serif;
+}
+
+.paragraph {
+    max-width: 700px;
+    font-family: 'Schibsted Grotesk', sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 145%;
+    letter-spacing: -1%;
     color: #FFFFFF;
 }
 
